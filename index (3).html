@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LIBARE CONSTRUCTION ENGINEERING (LCE) - 100% Papua New Guinea owned construction and engineering company based in Lae, Morobe Province. Delivering excellence in engineering, construction, fabrication, maintenance and project management across PNG.">
+    <meta name="keywords" content="LIBARE Construction, LCE, construction company Lae PNG, engineering PNG, building contractors Morobe, civil engineering Papua New Guinea, metal fabrication Lae, project management PNG">
+    <title>LIBARE CONSTRUCTION ENGINEERING | LCE — Professional Construction &amp; Engineering in Papua New Guinea</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Poppins:wght@500;600&amp;display=swap');
+        
+        :root {
+            --primary: #0f172a;
+            --accent: #ea580c;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Poppins', 'Inter', system_ui, sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+
+        .section-header {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(to right, #ea580c, #f97316);
+            border-radius: 3px;
+        }
+
+        .nav-active {
+            color: #ea580c;
+            font-weight: 600;
+        }
+
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .value-card {
+            transition: all 0.3s ease;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-4px);
+            border-color: #ea580c;
+        }
+
+        .team-card {
+            transition: all 0.3s ease;
+        }
+
+        .nav-scrolled {
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            background-color: rgba(255,255,255,0.95);
+            backdrop-filter: blur(12px);
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.65)), url('images/hero-construction.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .modern-table {
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+        
+        .modern-table th {
+            background-color: #0f172a;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+        
+        .modern-table td, .modern-table th {
+            padding: 14px 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .modern-table tr:hover {
+            background-color: #f8fafc;
+        }
+
+        .floating-whatsapp {
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        @keyframes pulse-whatsapp {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .construction-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+
+        .accent-orange {
+            color: #ea580c;
+        }
+
+        .prose-custom p {
+            color: #475569;
+            line-height: 1.75;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- NAVBAR -->
+    <nav id="navbar" class="bg-white border-b border-slate-200 sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-6 lg:px-10 py-4 flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="flex items-center justify-center w-12 h-12 bg-slate-900 rounded-2xl shadow-inner">
+                        <div class="text-center">
+                            <span class="text-white text-3xl font-black tracking-tighter">LCE</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="font-bold text-2xl tracking-tighter text-slate-900">LIBARE</div>
+                        <div class="text-[10px] font-semibold text-orange-600 -mt-1.5 tracking-[1.5px]">CONSTRUCTION ENGINEERING</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="#about" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">About</a>
+                    <a href="#services" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Services</a>
+                    <a href="#strategy" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Strategy</a>
+                    <a href="#team" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Our Team</a>
+                    <a href="#hse" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">HSE &amp; Quality</a>
+                    <a href="#why-us" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Why LCE</a>
+                </div>
+
+                <div class="hidden lg:flex items-center gap-x-3">
+                    <a href="#contact" 
+                       class="px-6 py-2.5 rounded-2xl bg-white border border-slate-300 hover:border-slate-400 text-slate-700 text-sm font-semibold transition-all active:scale-[0.985]">
+                        Contact Us
+                    </a>
+                    <a href="https://wa.me/67582862459?text=Hello%20LIBARE%20Construction%20Engineering%2C%20I%20would%20like%20to%20discuss%20a%20project." 
+                       target="_blank"
+                       class="px-5 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold flex items-center gap-x-2 transition-all active:scale-[0.985]">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn"
+                        class="lg:hidden w-11 h-11 flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-2xl transition-colors"
+                        aria-label="Toggle menu">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t bg-white">
+            <div class="px-6 py-4 flex flex-col gap-y-1 text-sm font-medium">
+                <a href="#about" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">About Us</a>
+                <a href="#services" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">Our Services</a>
+                <a href="#strategy" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">Strategic Direction</a>
+                <a href="#team" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">Leadership &amp; Team</a>
+                <a href="#hse" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">HSE &amp; Quality</a>
+                <a href="#why-us" class="mobile-nav-link py-3 px-4 rounded-2xl hover:bg-slate-100 text-slate-700">Why Partner with LCE</a>
+                
+                <div class="pt-3 mt-2 border-t flex flex-col gap-y-2">
+                    <a href="#contact" class="py-3 px-4 text-center rounded-2xl border border-slate-300 text-slate-700 font-semibold">Contact Us</a>
+                    <a href="https://wa.me/67582862459?text=Hello%20LIBARE%20Construction%20Engineering%2C%20I%20would%20like%20to%20discuss%20a%20project." 
+                       target="_blank"
+                       class="py-3 px-4 text-center rounded-2xl bg-emerald-600 text-white font-semibold flex items-center justify-center gap-x-2">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-bg h-[100dvh] min-h-[620px] flex items-center relative">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10 pt-16">
+            <div class="max-w-3xl">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-x-2 bg-white/95 backdrop-blur-md shadow-sm border border-white/60 text-slate-700 text-xs font-bold tracking-[1.25px] px-4 h-8 rounded-3xl mb-6">
+                    <div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span>100% PAPUA NEW GUINEA OWNED &amp; OPERATED</span>
+                </div>
+
+                <h1 class="text-6xl lg:text-7xl xl:text-7xl font-black tracking-tighter text-white leading-[0.96]">
+                    DELIVERING EXCELLENCE<br>IN ENGINEERING,<br>CONSTRUCTION &amp;<br>MAINTENANCE
+                </h1>
+                
+                <p class="mt-6 max-w-lg text-xl text-white/90 leading-tight">
+                    Your trusted partner for professional construction, engineering, and project management solutions across Papua New Guinea.
+                </p>
+
+                <div class="mt-9 flex flex-wrap items-center gap-4">
+                    <a href="#services" 
+                       class="group inline-flex items-center justify-center gap-x-3 bg-white hover:bg-orange-50 active:bg-orange-100 transition-all text-slate-900 font-semibold text-base px-8 h-14 rounded-3xl shadow-xl shadow-black/10">
+                        <span>Explore Our Services</span>
+                        <i class="fas fa-arrow-right group-active:translate-x-0.5 transition-transform"></i>
+                    </a>
+                    
+                    <a href="#contact" 
+                       class="inline-flex items-center justify-center gap-x-3 border border-white/70 hover:bg-white/10 active:bg-white/20 transition-all text-white font-semibold text-base px-7 h-14 rounded-3xl">
+                        <span>Get a Quote</span>
+                    </a>
+                </div>
+
+                <div class="mt-10 flex items-center gap-x-8 text-white/80 text-sm">
+                    <div class="flex items-center -space-x-2">
+                        <div class="w-7 h-7 bg-white/90 rounded-full border border-white/50 ring-1 ring-white/30"></div>
+                        <div class="w-7 h-7 bg-white/90 rounded-full border border-white/50 ring-1 ring-white/30"></div>
+                        <div class="w-7 h-7 bg-white/90 rounded-full border border-white/50 ring-1 ring-white/30"></div>
+                    </div>
+                    <div>
+                        <span class="font-semibold text-white">Established January 2024</span><br>
+                        <span class="text-xs tracking-wide">Lae, Morobe Province, PNG</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center text-white/60 text-xs tracking-[2px]">
+            <span>SCROLL TO DISCOVER</span>
+            <i class="fas fa-chevron-down mt-1.5 text-sm animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="border-b bg-white">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-5">
+            <div class="flex flex-wrap justify-center lg:justify-between items-center gap-x-8 gap-y-4 text-center text-xs lg:text-sm">
+                <div class="flex items-center gap-x-2 text-slate-500">
+                    <i class="fas fa-check-circle text-emerald-500"></i>
+                    <span class="font-medium">IPA Registered • Certificate No. 6-128124160</span>
+                </div>
+                <div class="flex items-center gap-x-2 text-slate-500">
+                    <i class="fas fa-check-circle text-emerald-500"></i>
+                    <span class="font-medium">TIN: 501343999</span>
+                </div>
+                <div class="flex items-center gap-x-2 text-slate-500">
+                    <i class="fas fa-map-marker-alt text-orange-500"></i>
+                    <span class="font-medium">Lae Market, Morobe Province</span>
+                </div>
+                <div class="flex items-center gap-x-2 text-slate-500">
+                    <i class="fas fa-hard-hat text-orange-500"></i>
+                    <span class="font-medium">Multidisciplinary Team • 20+ Years Combined Experience</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="max-w-screen-2xl mx-auto px-6 lg:px-10 pt-16 pb-12">
+        <div class="grid lg:grid-cols-12 gap-x-12 gap-y-10 items-center">
+            <!-- Text Content -->
+            <div class="lg:col-span-7">
+                <div class="uppercase tracking-[2px] text-orange-600 text-xs font-extrabold mb-3">EST. JANUARY 2024 • LAE, MOROBE</div>
+                <h2 class="section-header text-5xl font-black tracking-tighter text-slate-900">About LIBARE<br>Construction Engineering</h2>
+                
+                <div class="prose-custom max-w-2xl mt-6 text-[15.5px] leading-relaxed text-slate-600">
+                    <p>LIBARE CONSTRUCTION ENGINEERING (LCE) is a dynamic, 100% Papua New Guinea-owned multipurpose construction and engineering company. Headquartered in Lae, we were founded to meet the growing demand for high-quality engineering construction, building, and maintenance services across public and private sectors throughout Papua New Guinea and the region.</p>
+                    
+                    <p class="mt-4">We deliver end-to-end solutions — from initial design and planning through to construction, project management, completion, and ongoing maintenance. Our multidisciplinary team brings together expertise in civil engineering, structural works, mechanical fabrication, electrical and plumbing services, carpentry, painting, and general construction.</p>
+                </div>
+
+                <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-white border border-slate-100 rounded-3xl p-5">
+                        <div class="text-orange-600"><i class="fas fa-globe fa-lg"></i></div>
+                        <div class="mt-4 text-sm font-semibold">100% Local Ownership</div>
+                        <div class="text-xs text-slate-500 mt-1 leading-snug">Genuine PNG company with deep roots in the community</div>
+                    </div>
+                    <div class="bg-white border border-slate-100 rounded-3xl p-5">
+                        <div class="text-orange-600"><i class="fas fa-users fa-lg"></i></div>
+                        <div class="mt-4 text-sm font-semibold">Nation Building Focus</div>
+                        <div class="text-xs text-slate-500 mt-1 leading-snug">Skills transfer &amp; meaningful employment for PNG technical graduates</div>
+                    </div>
+                    <div class="bg-white border border-slate-100 rounded-3xl p-5">
+                        <div class="text-orange-600"><i class="fas fa-handshake fa-lg"></i></div>
+                        <div class="mt-4 text-sm font-semibold">International Standards</div>
+                        <div class="text-xs text-slate-500 mt-1 leading-snug">Combined with deep understanding of the PNG operating environment</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image -->
+            <div class="lg:col-span-5">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[16/10.2] lg:aspect-auto lg:h-full">
+                    <img src="images/team-planning.jpg" alt="LIBARE Construction Engineering team reviewing project plans on site in Papua New Guinea" 
+                         class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-br from-slate-900/40 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-5 left-5 right-5">
+                        <div class="inline-block bg-white/95 text-slate-900 text-xs font-bold px-4 py-1.5 rounded-2xl shadow">Diverse &amp; Experienced PNG Team</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Company at a Glance -->
+        <div class="mt-16">
+            <div class="flex items-end justify-between mb-6">
+                <div>
+                    <div class="uppercase text-orange-600 tracking-[1.5px] text-xs font-extrabold">COMPANY AT A GLANCE</div>
+                    <h3 class="text-3xl font-black tracking-tight">Key Facts &amp; Registration</h3>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-3xl p-6 border border-slate-100">
+                    <div class="text-xs uppercase tracking-widest text-slate-500">Registered Name</div>
+                    <div class="font-semibold text-xl mt-1 tracking-tight">LIBARE CONSTRUCTION ENGINEERING</div>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-slate-100">
+                    <div class="text-xs uppercase tracking-widest text-slate-500">Trading As</div>
+                    <div class="font-black text-4xl text-orange-600 tracking-tighter mt-1">LCE</div>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-slate-100">
+                    <div class="text-xs uppercase tracking-widest text-slate-500">Date of Incorporation</div>
+                    <div class="font-semibold text-2xl mt-1">27 January 2024</div>
+                    <div class="text-emerald-600 text-xs mt-1 flex items-center gap-x-1"><i class="fas fa-check-circle"></i> <span>IPA Certificate No. 6-128124160</span></div>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-slate-100">
+                    <div class="text-xs uppercase tracking-widest text-slate-500">Tax Identification No. (TIN)</div>
+                    <div class="font-mono text-2xl font-semibold mt-1 tracking-tight">501343999</div>
+                </div>
+            </div>
+
+            <div class="mt-4 grid md:grid-cols-3 gap-4 text-sm">
+                <div class="bg-white rounded-3xl px-6 py-5 border border-slate-100 flex gap-x-4 items-start">
+                    <i class="fas fa-user-tie text-orange-500 mt-1 fa-fw"></i>
+                    <div>
+                        <div class="font-semibold">Principal Director</div>
+                        <div class="text-slate-600">Lincoln Kama Ranpi</div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl px-6 py-5 border border-slate-100 flex gap-x-4 items-start">
+                    <i class="fas fa-university text-orange-500 mt-1 fa-fw"></i>
+                    <div>
+                        <div class="font-semibold">Bankers</div>
+                        <div class="text-slate-600">Kina Bank — Lae Market Branch<br><span class="text-xs">Cheque Account</span></div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl px-6 py-5 border border-slate-100 flex gap-x-4 items-start">
+                    <i class="fas fa-map-marker-alt text-orange-500 mt-1 fa-fw"></i>
+                    <div>
+                        <div class="font-semibold">Official Address</div>
+                        <div class="text-slate-600 text-sm">Unit 6, Balus Street Commercial Complex,<br>Lae Market, Lae, Morobe Province, PNG</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="bg-white border-y border-slate-100 py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-y-4 mb-10">
+                <div>
+                    <div class="text-orange-600 text-xs font-extrabold tracking-[2px]">WHAT WE OFFER</div>
+                    <h2 class="text-5xl font-black tracking-tighter">Our Services</h2>
+                </div>
+                <p class="max-w-md text-slate-600">Comprehensive construction, engineering and maintenance services delivered by qualified tradespeople and supervised by experienced professionals.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-6">
+                <!-- Engineering & Fabrication -->
+                <div class="service-card bg-slate-900 text-white rounded-3xl p-8 lg:p-9">
+                    <div class="flex items-center gap-x-4 mb-6">
+                        <div class="w-12 h-12 bg-orange-500/90 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-cogs text-3xl text-white"></i>
+                        </div>
+                        <div>
+                            <div class="uppercase tracking-[1.5px] text-xs text-orange-400 font-bold">CORE CAPABILITY</div>
+                            <h3 class="text-3xl font-black tracking-tight">Engineering &amp; Fabrication</h3>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-[13px] text-[15px]">
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Metal Fabrication &amp; Welding</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Machining &amp; Maintenance Fitting</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Engineering Workshop Services</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Building Construction (Residential, Commercial, Institutional)</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Building Maintenance &amp; Renovations</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-orange-400 mt-1.5 fa-fw fa-sm"></i> <span>Interior Design &amp; Fit-out</span></li>
+                    </ul>
+                </div>
+
+                <!-- Construction & Maintenance -->
+                <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 lg:p-9">
+                    <div class="flex items-center gap-x-4 mb-6">
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-hard-hat text-3xl"></i>
+                        </div>
+                        <div>
+                            <div class="uppercase tracking-[1.5px] text-xs text-emerald-600 font-bold">DELIVERED DAILY</div>
+                            <h3 class="text-3xl font-black tracking-tight text-slate-900">Construction &amp; Maintenance</h3>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-[13px] text-[15px] text-slate-700">
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>Electrical Installation &amp; Maintenance</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>Plumbing &amp; Drainage Services</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>Fencing &amp; Perimeter Works</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>Painting, Sandblasting &amp; Surface Finishing</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>General Construction Works</span></li>
+                        <li class="flex gap-x-3"><i class="fas fa-check text-emerald-500 mt-1.5 fa-fw fa-sm"></i> <span>Labour Hire &amp; Workforce Supply</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-6 text-center">
+                <p class="text-sm text-slate-500">All services are delivered with strict adherence to safety standards, quality workmanship, and project timelines.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC DIRECTION -->
+    <section id="strategy" class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-16">
+        <div class="max-w-3xl mb-10">
+            <div class="text-orange-600 text-xs font-extrabold tracking-[2px]">OUR NORTH STAR</div>
+            <h2 class="text-5xl font-black tracking-tighter">Strategic Direction</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-x-8 gap-y-8">
+            <!-- Mission -->
+            <div class="bg-white border border-slate-100 rounded-3xl p-8">
+                <div class="uppercase text-xs tracking-widest text-orange-600 font-extrabold mb-3">MISSION</div>
+                <blockquote class="text-[17px] leading-tight font-medium text-slate-700">
+                    “To deliver tailored, high-quality engineering construction products and maintenance services that consistently meet or exceed our clients’ expectations, while generating sustainable returns for our stakeholders and contributing to PNG’s development.”
+                </blockquote>
+            </div>
+
+            <!-- Vision -->
+            <div class="bg-white border border-slate-100 rounded-3xl p-8">
+                <div class="uppercase text-xs tracking-widest text-orange-600 font-extrabold mb-3">VISION</div>
+                <blockquote class="text-[17px] leading-tight font-medium text-slate-700">
+                    “To be recognised as one of Papua New Guinea’s most reliable and professional construction and engineering companies — known for quality craftsmanship, timely delivery, safety excellence, and meaningful contribution to local skills development and national infrastructure.”
+                </blockquote>
+            </div>
+        </div>
+
+        <!-- Core Values -->
+        <div class="mt-12">
+            <div class="flex items-baseline justify-between mb-6">
+                <div>
+                    <div class="text-xs font-extrabold tracking-widest text-orange-600">OUR FOUNDATION</div>
+                    <h3 class="text-3xl font-black tracking-tight">Core Values</h3>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-4">
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-handshake text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Client Commitment</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">We put our clients’ needs and satisfaction at the centre of everything we do.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-users text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Teamwork &amp; Respect</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">We believe in the power of collaborative, respectful, and inclusive teams.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-equals text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Gender Equality &amp; Local Empowerment</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">We actively promote equal opportunity and develop PNG talent.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-balance-scale text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Integrity &amp; Transparency</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">Honesty, ethical conduct, and clear communication guide all our dealings.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-shield-alt text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Safety First</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">The health and safety of our people, partners, and the public is non-negotiable.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-leaf text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Environmental Responsibility</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">We strive to minimise our environmental footprint and operate sustainably.</div>
+                </div>
+                <div class="value-card bg-white border border-slate-200 hover:border-orange-200 rounded-3xl px-5 py-5 flex flex-col">
+                    <i class="fas fa-sync-alt text-orange-500 text-2xl mb-3"></i>
+                    <div class="font-bold text-sm">Continuous Improvement</div>
+                    <div class="text-xs text-slate-500 mt-auto pt-2">We embrace innovation, training, and better methods to deliver superior outcomes.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Strategic Objectives -->
+        <div class="mt-14">
+            <div class="mb-5">
+                <div class="text-xs font-extrabold tracking-widest text-orange-600">2024–2028 ROADMAP</div>
+                <h3 class="text-3xl font-black tracking-tight">Strategic Objectives</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-x-5 gap-y-3 text-[15px]">
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">01</div>
+                    <div>Maintain the highest standards of craftsmanship and quality to fully satisfy clients across every project.</div>
+                </div>
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">02</div>
+                    <div>Become a customer-centric organisation that anticipates needs and delivers exceptional service experiences.</div>
+                </div>
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">03</div>
+                    <div>Grow as a competitive, dynamic local construction leader capable of securing and successfully delivering larger and more complex projects.</div>
+                </div>
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">04</div>
+                    <div>Create meaningful employment and practical training opportunities, especially for technical and vocational school leavers.</div>
+                </div>
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">05</div>
+                    <div>Partner with government, resource companies, and communities to deliver quality, affordable infrastructure that supports national development.</div>
+                </div>
+                <div class="flex gap-x-4 bg-white border border-slate-100 rounded-3xl p-5">
+                    <div class="font-mono text-orange-600 font-black text-3xl w-8 flex-shrink-0">06</div>
+                    <div>Achieve sustainable profitability that rewards shareholders and fuels continuous improvement and growth.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section id="team" class="bg-slate-900 text-white py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="max-w-2xl mb-9">
+                <div class="uppercase tracking-[2px] text-orange-400 text-xs font-extrabold">EXPERIENCED LEADERSHIP</div>
+                <h2 class="text-white text-5xl font-black tracking-tighter">Leadership &amp; Our Team</h2>
+                <p class="mt-3 text-white/70">LCE is led by an experienced and dedicated management team with strong technical and commercial backgrounds. Our people bring together decades of combined experience in construction, engineering, project management, finance, and safety.</p>
+            </div>
+
+            <!-- Key Leadership Highlights -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+                <div class="bg-white/5 border border-white/10 backdrop-blur rounded-3xl p-6">
+                    <div class="text-orange-400 text-xs tracking-widest">WBM 001</div>
+                    <div class="font-bold text-xl mt-1">Shirley Kama</div>
+                    <div class="text-emerald-400 text-sm">Managing Director • CPA Accountant • 10+ years</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 backdrop-blur rounded-3xl p-6">
+                    <div class="text-orange-400 text-xs tracking-widest">PRINCIPAL</div>
+                    <div class="font-bold text-xl mt-1">Lincoln Kama Ranpi</div>
+                    <div class="text-emerald-400 text-sm">Principal Director • Business Leadership</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 backdrop-blur rounded-3xl p-6">
+                    <div class="text-orange-400 text-xs tracking-widest">WBM 002</div>
+                    <div class="font-bold text-xl mt-1">Benjamin Papi</div>
+                    <div class="text-emerald-400 text-sm">Operations Manager • Building Degree • 7+ years</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 backdrop-blur rounded-3xl p-6">
+                    <div class="text-orange-400 text-xs tracking-widest">WBM 004</div>
+                    <div class="font-bold text-xl mt-1">Joel Rauth</div>
+                    <div class="text-emerald-400 text-sm">Project Engineer • Civil Engineer • 13+ years</div>
+                </div>
+            </div>
+
+            <!-- Full Team Tables -->
+            <div class="mb-6 flex items-center justify-between">
+                <h3 class="font-bold text-2xl tracking-tight">Complete Team Directory</h3>
+                <div class="text-xs px-3 py-1 bg-white/10 rounded-2xl text-white/60 hidden md:block">Administration • Technical • Supervisory</div>
+            </div>
+
+            <!-- Admin & Management Table -->
+            <div class="mb-8 overflow-x-auto rounded-3xl border border-white/10">
+                <table class="modern-table w-full min-w-[920px] text-sm bg-white text-slate-800">
+                    <thead>
+                        <tr>
+                            <th class="text-left w-20">No.</th>
+                            <th class="text-left">Name</th>
+                            <th class="text-left">Position / Role</th>
+                            <th class="text-left">Qualification</th>
+                            <th class="text-left w-28">Experience</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-[13.5px]">
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 001</td><td class="font-medium">Shirley Kama</td><td>Managing Director</td><td>CPA Accountant</td><td>10+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">—</td><td class="font-medium">Lincoln Kama Ranpi</td><td>Principal Director</td><td>Business Leadership</td><td>—</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 002</td><td class="font-medium">Benjamin Papi</td><td>Operations Manager</td><td>Building Degree</td><td>7+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 003</td><td class="font-medium">Felix John</td><td>Project Manager</td><td>Tradesman (Panel Beating &amp; Spray Painting)</td><td>20+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 004</td><td class="font-medium">Joel Rauth</td><td>Project Engineer</td><td>Civil Engineer</td><td>13+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 005</td><td class="font-medium">Steward Solomon</td><td>Architecture Designer</td><td>Architecture</td><td>12+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 006</td><td class="font-medium">Joe Taka</td><td>Administration &amp; Finance Officer</td><td>CPA &amp; Masters in Accounting</td><td>12+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 007</td><td class="font-medium">James Kay</td><td>Safety Officer</td><td>Safety Certified</td><td>12+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 008</td><td class="font-medium">Melvin Clark</td><td>Reception</td><td>Madang Technical College</td><td>7+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 009</td><td class="font-medium">Luke Mark</td><td>Driver</td><td>Class 4 &amp; Class 6 Licence</td><td>9+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 010</td><td class="font-medium">Barnabas Numbo</td><td>Quality Control &amp; Assurance</td><td>Tradesman (Panel Beating &amp; Spray Painting)</td><td>32+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 011</td><td class="font-medium">Mathew Paul</td><td>Project Supervisor</td><td>Tradesman Carpenter</td><td>19+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 012</td><td class="font-medium">John Opry</td><td>Payroll Officer</td><td>Degree in Finance</td><td>8+ years</td></tr>
+                        <tr><td class="font-mono text-orange-600 font-semibold">WBM 013</td><td class="font-medium">Jonny Uriny</td><td>Storeman</td><td>Certificate in Carpentry &amp; Plumbing</td><td>5+ years</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Technical Team -->
+            <div class="mb-4">
+                <h4 class="font-semibold tracking-tight mb-3 text-orange-400 text-sm uppercase">Technical &amp; Supervisory Team</h4>
+            </div>
+            <div class="overflow-x-auto rounded-3xl border border-white/10">
+                <table class="modern-table w-full min-w-[720px] text-sm bg-white text-slate-800">
+                    <thead>
+                        <tr>
+                            <th class="text-left w-24">Trade No.</th>
+                            <th class="text-left">Name</th>
+                            <th class="text-left">Trade / Profession</th>
+                            <th class="text-left">Experience</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-[13.5px]">
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0010</td><td class="font-medium">Daniel Wanga</td><td>Carpenter</td><td>23 years</td></tr>
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0020</td><td class="font-medium">George Aba</td><td>Industrial Painter</td><td>20 years</td></tr>
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0030</td><td class="font-medium">Sent Poki</td><td>Plumber</td><td>26 years</td></tr>
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0040</td><td class="font-medium">Allan John</td><td>Welder &amp; Fabrication</td><td>21 years</td></tr>
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0050</td><td class="font-medium">Andrew Kevin</td><td>Electrician</td><td>23 years</td></tr>
+                        <tr><td class="font-mono text-emerald-600 font-semibold">WBT 0060</td><td class="font-medium">Mathew Mossi</td><td>Boiler Maker</td><td>18 years</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-6 text-xs text-white/60 max-w-3xl">
+                Beyond our core staff, LCE maintains a ready pool of skilled tradespeople and general labourers who can be mobilised quickly for projects of any scale. We also provide labour hire services in key trades including Carpentry, Plumbing, Welding, Electrical, Painting, Boilermaking, and Civil/Mechanical Engineering support.
+            </div>
+        </div>
+    </section>
+
+    <!-- HSE & QUALITY -->
+    <section id="hse" class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-16">
+        <div class="grid lg:grid-cols-12 gap-x-10 gap-y-8">
+            <div class="lg:col-span-5">
+                <div class="sticky top-24">
+                    <div class="text-emerald-600 text-xs font-extrabold tracking-[2px]">ZERO HARM PHILOSOPHY</div>
+                    <h2 class="text-5xl font-black tracking-tighter leading-none mt-1">Health, Safety,<br>Environment &amp;<br>Quality</h2>
+                    <p class="mt-5 text-slate-600">At LCE, safety is not just a priority — it is a core value and an integral part of how we plan and execute every task.</p>
+                    
+                    <div class="mt-7 inline-flex items-center gap-x-2 text-sm font-semibold text-emerald-700 bg-emerald-50 px-5 h-10 rounded-3xl">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Our goal is zero harm — to people, property, and the environment.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-clipboard-check text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">HSE First at Every Meeting</div>
+                        <div class="text-sm text-slate-600">Health and safety is the first agenda item at every management meeting and features prominently in leadership reporting.</div>
+                    </div>
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-hard-hat text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">Integrated Planning</div>
+                        <div class="text-sm text-slate-600">We integrate HSE and quality considerations into all decision-making and project planning.</div>
+                    </div>
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-graduation-cap text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">Training &amp; Resources</div>
+                        <div class="text-sm text-slate-600">We provide appropriate training, equipment, and resources so every team member can work safely and competently.</div>
+                    </div>
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-search text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">Robust Systems</div>
+                        <div class="text-sm text-slate-600">Hazard identification, near-miss reporting, incident investigation, and continuous improvement processes.</div>
+                    </div>
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-balance-scale text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">Full Regulatory Compliance</div>
+                        <div class="text-sm text-slate-600">We comply fully with all applicable PNG laws, regulations, and client-specific safety requirements.</div>
+                    </div>
+                    <div class="bg-white border border-emerald-100 rounded-3xl p-6">
+                        <i class="fas fa-leaf text-emerald-500 text-2xl mb-4"></i>
+                        <div class="font-semibold mb-1">Environmental Stewardship</div>
+                        <div class="text-sm text-slate-600">We actively minimise environmental impacts and promote sustainable practices on every project.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATUTORY COMPLIANCE -->
+    <section class="border-y bg-white py-12">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="flex flex-col lg:flex-row gap-y-6 items-start lg:items-center justify-between mb-8">
+                <div>
+                    <div class="text-xs uppercase tracking-[2px] text-orange-600 font-extrabold">FULLY AUTHORISED TO OPERATE NATIONWIDE</div>
+                    <h3 class="text-3xl font-black tracking-tight">Statutory Compliance &amp; Registration</h3>
+                </div>
+                <div class="text-sm max-w-xs text-slate-600">LIBARE CONSTRUCTION ENGINEERING is fully compliant with the regulatory requirements of the Independent State of Papua New Guinea.</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div class="rounded-3xl border border-slate-200 bg-white p-6">
+                    <div class="font-mono text-xs text-orange-600 tracking-widest">INVESTMENT PROMOTION AUTHORITY</div>
+                    <div class="mt-3 font-semibold">Certificate of Registration of Business Name</div>
+                    <div class="font-mono text-xl font-bold text-slate-800 mt-1">6-128124160</div>
+                    <div class="text-emerald-600 text-xs mt-1">Issued: 27 January 2024</div>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-6">
+                    <div class="font-mono text-xs text-orange-600 tracking-widest">INTERNAL REVENUE COMMISSION</div>
+                    <div class="mt-3 font-semibold">Taxpayer Identification Number (TIN)</div>
+                    <div class="font-mono text-xl font-bold text-slate-800 mt-1">501343999</div>
+                    <div class="text-emerald-600 text-xs mt-1">Issued: 22 February 2024</div>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-6 flex flex-col">
+                    <div>
+                        <div class="font-mono text-xs text-orange-600 tracking-widest">OTHER COMPLIANCE</div>
+                        <div class="mt-3 space-y-2 text-sm">
+                            <div class="flex justify-between"><span>Tax Certificate of Compliance</span> <span class="text-amber-600 text-xs font-medium">IN PROGRESS</span></div>
+                            <div>Legal Representation — To be engaged as required</div>
+                            <div>Accountant &amp; Auditors — To be appointed</div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-4 text-[10px] text-slate-400">Copies of certificates available upon request. All necessary insurances maintained.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY PARTNER WITH LCE -->
+    <section id="why-us" class="max-w-screen-2xl mx-auto px-6 lg:px-10 py-16">
+        <div class="text-center mb-10">
+            <div class="text-orange-600 text-xs font-extrabold tracking-[2px]">THE LCE DIFFERENCE</div>
+            <h2 class="text-5xl font-black tracking-tighter">Why Partner with LCE?</h2>
+            <p class="mt-3 max-w-lg mx-auto text-slate-600">Choosing the right construction partner is critical to project success. Here’s why clients across Papua New Guinea trust LIBARE CONSTRUCTION ENGINEERING.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-globe text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">100% Local Ownership</div>
+                <p class="mt-2 text-sm text-slate-600">Genuine PNG company with deep roots in the community and full understanding of local operating conditions, regulations, and culture.</p>
+            </div>
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-award text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">Quality Craftsmanship</div>
+                <p class="mt-2 text-sm text-slate-600">We never compromise on standards. Our team takes pride in delivering work that stands the test of time and meets the highest expectations.</p>
+            </div>
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-shield-alt text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">Safety &amp; Compliance First</div>
+                <p class="mt-2 text-sm text-slate-600">Robust HSE systems, trained personnel, and a zero-harm philosophy protect your project, your people, and your reputation.</p>
+            </div>
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-headset text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">Customer-Centric Approach</div>
+                <p class="mt-2 text-sm text-slate-600">We listen first, then deliver. Flexible, responsive, and focused on solutions that work for you — not just the easiest path for us.</p>
+            </div>
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-user-tie text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">Experienced Multidisciplinary Team</div>
+                <p class="mt-2 text-sm text-slate-600">From civil engineers and project managers to master tradespeople, we bring the right skills for every scope and project size.</p>
+            </div>
+            <div class="bg-white border border-slate-100 p-7 rounded-3xl">
+                <i class="fas fa-clock text-3xl text-orange-500 mb-5"></i>
+                <div class="font-bold text-xl tracking-tight">Reliable Project Delivery</div>
+                <p class="mt-2 text-sm text-slate-600">Strong project management discipline means we hit milestones, control costs, communicate proactively, and stand behind our work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section id="contact" class="construction-gradient text-white py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="grid lg:grid-cols-2 gap-x-16 gap-y-12">
+                <!-- Contact Info -->
+                <div>
+                    <div class="uppercase tracking-[2px] text-orange-400 text-xs font-extrabold mb-2">LET'S BUILD TOGETHER</div>
+                    <h2 class="text-5xl font-black tracking-tighter">Contact Us</h2>
+                    <p class="mt-3 max-w-md text-white/75">We welcome the opportunity to discuss your next project. Reach out via phone, WhatsApp, or the form below.</p>
+
+                    <div class="mt-8 space-y-5 text-sm">
+                        <div class="flex gap-x-4">
+                            <i class="fas fa-map-marker-alt text-orange-400 w-5 mt-1"></i>
+                            <div>
+                                <div class="font-semibold">LIBARE CONSTRUCTION ENGINEERING</div>
+                                <div class="text-white/70">Unit #6, Balus Street Commercial Business Complex<br>Lae Market, Lae, Morobe Province<br>Papua New Guinea</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fas fa-envelope text-orange-400 w-5 mt-1"></i>
+                            <div>
+                                <a href="mailto:libareconstructionengineering@gmail.com" class="hover:underline">libareconstructionengineering@gmail.com</a><br>
+                                <span class="text-xs text-white/60">Alternative: lincolnkama575@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fas fa-phone text-orange-400 w-5 mt-1"></i>
+                            <div>
+                                <a href="tel:+67570339125" class="hover:underline">+675 7033 9125</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fab fa-whatsapp text-emerald-400 w-5 mt-1"></i>
+                            <div>
+                                <a href="https://wa.me/67582862459" target="_blank" class="hover:underline">+675 8286 2459 (WhatsApp)</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fas fa-mail-bulk text-orange-400 w-5 mt-1"></i>
+                            <div>
+                                Postal Address: <span class="text-white/80">P.O. Box 2733, Lae, Top Town, Morobe Province, PNG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/20 text-xs text-white/50">
+                        Approved by: <span class="font-semibold text-white">Mr. Lincoln Kama Ranpi</span>, Principal Director
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white rounded-3xl p-8 text-slate-800">
+                    <h3 class="font-bold text-2xl tracking-tight mb-1">Request a Quote or Consultation</h3>
+                    <p class="text-xs text-slate-500 mb-6">We typically respond within 24 hours on business days.</p>
+                    
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold text-slate-500 block mb-1.5">Full Name</label>
+                                <input type="text" id="name" required class="w-full border border-slate-300 focus:border-orange-400 rounded-2xl px-4 py-3 text-sm outline-none transition-colors" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold text-slate-500 block mb-1.5">Phone / WhatsApp</label>
+                                <input type="tel" id="phone" required class="w-full border border-slate-300 focus:border-orange-400 rounded-2xl px-4 py-3 text-sm outline-none transition-colors" placeholder="+675 ...">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="text-xs font-semibold text-slate-500 block mb-1.5">Email Address</label>
+                            <input type="email" id="email" required class="w-full border border-slate-300 focus:border-orange-400 rounded-2xl px-4 py-3 text-sm outline-none transition-colors" placeholder="you@company.com">
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-semibold text-slate-500 block mb-1.5">Service of Interest</label>
+                            <select id="service" class="w-full border border-slate-300 focus:border-orange-400 rounded-2xl px-4 py-3 text-sm outline-none transition-colors bg-white">
+                                <option value="">Select a service...</option>
+                                <option value="Engineering & Fabrication">Engineering &amp; Fabrication</option>
+                                <option value="Building Construction">Building Construction (Residential/Commercial)</option>
+                                <option value="Maintenance & Renovations">Maintenance &amp; Renovations</option>
+                                <option value="Electrical / Plumbing">Electrical or Plumbing Installation</option>
+                                <option value="Project Management">Project Management &amp; Supervision</option>
+                                <option value="Labour Hire">Labour Hire / Workforce Supply</option>
+                                <option value="Other">Other / Custom Requirement</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-semibold text-slate-500 block mb-1.5">Project Details / Message</label>
+                            <textarea id="message" rows="4" required class="w-full border border-slate-300 focus:border-orange-400 rounded-3xl px-4 py-3 text-sm outline-none transition-colors resize-y min-h-[96px]" placeholder="Please describe your project, timeline, or requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" 
+                                class="mt-2 w-full h-14 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-all text-white font-bold tracking-wider rounded-3xl flex items-center justify-center gap-x-2 text-sm shadow-xl shadow-orange-950/30">
+                            <span>SEND MESSAGE</span>
+                            <i class="fas fa-paper-plane ml-1"></i>
+                        </button>
+                        
+                        <p class="text-center text-[10px] text-slate-400">Your information is kept confidential. We respond promptly.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-white/70 text-xs py-8">
+        <div class="max-w-screen-2xl mx-auto px-6 lg:px-10">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-y-4">
+                <div>
+                    &copy; 2024–2026 <span class="font-semibold text-white">LIBARE CONSTRUCTION ENGINEERING</span> (LCE). All rights reserved.<br>
+                    <span class="text-[10px]">100% Papua New Guinea Owned &amp; Operated • Lae, Morobe Province</span>
+                </div>
+                <div class="flex items-center gap-x-5 text-xs">
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#team" class="hover:text-white transition-colors">Team</a>
+                    <a href="#hse" class="hover:text-white transition-colors">HSE</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+                <div class="text-right text-[10px] hidden md:block">
+                    Thank you for considering LIBARE CONSTRUCTION ENGINEERING.<br>
+                    We look forward to partnering with you on your next successful project.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/67582862459?text=Hello%20LIBARE%20Construction%20Engineering%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." 
+       target="_blank"
+       class="floating-whatsapp fixed bottom-6 right-6 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl shadow-emerald-950/50 ring-4 ring-emerald-400/30 hover:bg-emerald-600 active:scale-95 transition-all">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Success Modal -->
+    <div id="success-modal" onclick="hideModal()" class="hidden fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-6">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white max-w-md w-full rounded-3xl p-8 text-center shadow-2xl">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100">
+                <i class="fas fa-check-circle text-emerald-500 text-4xl"></i>
+            </div>
+            <h3 class="mt-6 text-2xl font-bold tracking-tight">Thank you!</h3>
+            <p class="mt-2 text-slate-600">Your message has been received. Our team will contact you within 24 hours to discuss your project requirements.</p>
+            
+            <div class="mt-7 flex flex-col gap-y-2">
+                <button onclick="hideModal()" class="h-12 rounded-2xl border border-slate-200 font-semibold text-sm active:bg-slate-50">Close</button>
+                <a href="https://wa.me/67582862459" target="_blank" class="h-12 flex items-center justify-center gap-x-2 rounded-2xl bg-emerald-600 text-white text-sm font-semibold">
+                    <i class="fab fa-whatsapp"></i> Continue on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind Script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#ea580c');
+            
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            'heading': ['Poppins', 'Inter', 'system-ui', 'sans-serif']
+                        }
+                    }
+                }
+            };
+        }
+
+        // Navbar scroll effect
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            let lastScroll = 0;
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('nav-scrolled');
+                } else {
+                    navbar.classList.remove('nav-scrolled');
+                }
+            });
+
+            // Active nav link highlighting
+            const sections = ['about', 'services', 'strategy', 'team', 'hse', 'why-us', 'contact'];
+            const navLinks = document.querySelectorAll('.nav-link');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function setActiveLink() {
+                let current = '';
+                const scrollPos = window.scrollY + 120;
+
+                sections.forEach(sectionId => {
+                    const section = document.getElementById(sectionId);
+                    if (section && section.offsetTop <= scrollPos) {
+                        current = sectionId;
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('nav-active', 'text-orange-600');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('nav-active', 'text-orange-600');
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', setActiveLink);
+            setActiveLink(); // initial
+        }
+
+        // Mobile menu
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+
+            btn.addEventListener('click', () => {
+                if (menu.classList.contains('hidden')) {
+                    menu.classList.remove('hidden');
+                    btn.innerHTML = '<i class="fas fa-times text-xl"></i>';
+                } else {
+                    menu.classList.add('hidden');
+                    btn.innerHTML = '<i class="fas fa-bars text-xl"></i>';
+                }
+            });
+
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    btn.innerHTML = '<i class="fas fa-bars text-xl"></i>';
+                });
+            });
+        }
+
+        // Smooth scroll for anchor links
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href').substring(1);
+                    const target = document.getElementById(targetId);
+                    
+                    if (target) {
+                        e.preventDefault();
+                        const offset = 80;
+                        const bodyRect = document.body.getBoundingClientRect().top;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition - bodyRect - offset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Contact Form Handler
+        function initContactForm() {
+            const form = document.getElementById('contact-form');
+            const modal = document.getElementById('success-modal');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                // Basic validation already handled by HTML5 required
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+
+                // Simulate sending (in real site this would POST to backend or use EmailJS / Formspree)
+                console.log('%c[LIBARE Website] Form submitted successfully:', 'color:#64748b', {
+                    name: name,
+                    email: email,
+                    phone: document.getElementById('phone').value,
+                    service: document.getElementById('service').value,
+                    message: document.getElementById('message').value
+                });
+
+                // Show success modal
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+
+                // Reset form
+                form.reset();
+            });
+        }
+
+        function hideModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+
+        // Keyboard escape for modal
+        function initModalKeyboard() {
+            document.addEventListener('keydown', function(e) {
+                if (e.key === "Escape") {
+                    const modal = document.getElementById('success-modal');
+                    if (!modal.classList.contains('hidden')) {
+                        modal.classList.remove('flex');
+                        modal.classList.add('hidden');
+                    }
+                }
+            });
+        }
+
+        // Initialize everything
+        function initializeWebsite() {
+            initializeTailwind();
+            initNavbar();
+            initMobileMenu();
+            initSmoothScroll();
+            initContactForm();
+            initModalKeyboard();
+
+            // Optional: Preload hero image hint
+            console.log('%c[LIBARE] Professional website initialized successfully.', 'color:#64748b; font-size:9px');
+            
+            // Easter egg: Console message for devs
+            // console.log('%c[LIBARE LCE] Built with care for Papua New Guinea development.', 'font-family:monospace;color:#ea580c');
+        }
+
+        // Boot
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initializeWebsite);
+        } else {
+            initializeWebsite();
+        }
+    </script>
+</body>
+</html>
